@@ -1,6 +1,6 @@
 # PharmGraph
 
-### An agentic AI system that explains drug–drug interactions from evidence — and refuses to guess
+### An agentic AI system that explains drug–drug interactions from evidence - and refuses to guess
 
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/)
 [![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-green.svg)](https://github.com/langchain-ai/langgraph)
@@ -9,7 +9,7 @@
 [![DDInter 2.0](https://img.shields.io/badge/validation-DDInter%202.0-red.svg)](https://ddinter2.scbdd.com)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
-Ask about a drug combination in plain language. PharmGraph traverses a 15,557-node biomedical knowledge graph, pulls clinical severity from DDInter 2.0, searches PubMed, and returns a mechanism you can trace back to a specific protein assay — or tells you it does not know.
+Ask about a drug combination in plain language. PharmGraph traverses a 15,557-node biomedical knowledge graph, pulls clinical severity from DDInter 2.0, searches PubMed, and returns a mechanism you can trace back to a specific protein assay - or tells you it does not know.
 
 <p align="center">
   <img src="data_analysis/kg_pair_warfarin_aspirin.png" width="90%" alt="Knowledge graph view of the warfarin + aspirin interaction">
@@ -20,7 +20,7 @@ Ask about a drug combination in plain language. PharmGraph traverses a 15,557-no
 
 ## The idea
 
-Most drug-interaction models are black-box classifiers: a probability, no reason. PharmGraph is built on one principle —
+Most drug-interaction models are black-box classifiers: a probability, no reason. PharmGraph is built on one principle -
 
 > **LLM reasoning should augment evidence, never replace it.**
 
@@ -90,13 +90,13 @@ guard_out               strips invented citations, "it's safe" language, dose am
 - **Dosing, diagnosis and stop/start advice are refused** before the model is called.
 - **No pair is ever skipped.** A deterministic coverage node re-checks what the agent missed.
 - **Citations must be real.** Only PubMed IDs the search tool actually returned survive the output guard.
-- **Prompt injection cannot move the needle.** The attempt is flagged, and severity comes from code — a fooled model still cannot change it.
+- **Prompt injection cannot move the needle.** The attempt is flagged, and severity comes from code - a fooled model still cannot change it.
 
 ---
 
 ## MCP server and auditable reports
 
-`mcp_server.py` exposes PharmGraph over the **Model Context Protocol**, so Claude Desktop or any MCP client can call its tools directly — resolve a brand name, check a pair, check an entire medication list, search the literature, or generate a full report.
+`mcp_server.py` exposes PharmGraph over the **Model Context Protocol**, so Claude Desktop or any MCP client can call its tools directly - resolve a brand name, check a pair, check an entire medication list, search the literature, or generate a full report.
 
 `generate_report` produces a structured interaction report that is **filled in by code from the tool results; no language model writes it.** It cannot alter a severity, invent a mechanism or offer treatment advice. The same code powers the **Download report** button in the app.
 
@@ -104,9 +104,9 @@ guard_out               strips invented citations, "it's safe" language, dose am
 
 ## How it was validated
 
-**Held out from the graph.** 1,000 drug pairs — half clinically confirmed, half not — with DDInter kept *out* of the retrieval graph, breaking the circularity that inflates most knowledge-graph benchmarks. Precision landed near 99%, with a single false positive across 500 negative pairs.
+**Held out from the graph.** 1,000 drug pairs - half clinically confirmed, half not - with DDInter kept *out* of the retrieval graph, breaking the circularity that inflates most knowledge-graph benchmarks. Precision landed near 99%, with a single false positive across 500 negative pairs.
 
-**The most informative result:** every single missed interaction had no shared protein target to find. Not one miss was a reasoning error, a name-resolution failure or a hallucination. The ceiling is data coverage, not the model — which is exactly why DrugBank was added and why the system reports "not determined" rather than "no interaction."
+**The most informative result:** every single missed interaction had no shared protein target to find. Not one miss was a reasoning error, a name-resolution failure or a hallucination. The ceiling is data coverage, not the model - which is exactly why DrugBank was added and why the system reports "not determined" rather than "no interaction."
 
 **Ablation across five configurations** on a shared benchmark, compared with McNemar's test (the correct choice for paired binary outcomes). The full pipeline significantly outperforms both an LLM-only baseline and a naive graph-plus-prompt baseline. Every configuration produced zero false alarms.
 
@@ -114,7 +114,7 @@ guard_out               strips invented citations, "it's safe" language, dose am
 
 **Confidence was checked, not assumed.** The hand-set tiers proved under-confident against real outcomes. The sample was too small to refit responsibly, so the gap is documented rather than quietly tuned away.
 
-**236 automated tests, no paid API calls.** The suite drives the agent with a *scripted fake LLM that misbehaves on purpose* — skipping pairs, inventing citations, leaking identifiers, emitting unsafe wording, looping forever, crashing mid-tool — and asserts the guards catch each one. Testing guardrails against a hostile model is the point; testing the happy path is not.
+**236 automated tests, no paid API calls.** The suite drives the agent with a *scripted fake LLM that misbehaves on purpose* - skipping pairs, inventing citations, leaking identifiers, emitting unsafe wording, looping forever, crashing mid-tool - and asserts the guards catch each one. Testing guardrails against a hostile model is the point; testing the happy path is not.
 
 ---
 
@@ -157,4 +157,4 @@ Stated plainly, because a system that hides its boundaries cannot be trusted wit
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+MIT - see [LICENSE](LICENSE)
