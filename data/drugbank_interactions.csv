@@ -1,0 +1,64 @@
+drug1_name,drug2_name,description
+Atazanavir,Prednisolone,The metabolism of Prednisolone can be decreased when combined with Atazanavir due to inhibition of CYP3A4.
+Atazanavir,Methylprednisolone,The metabolism of Methylprednisolone can be decreased when combined with Atazanavir due to inhibition of CYP3A4.
+Atazanavir,Hydrocortisone,The metabolism of Hydrocortisone can be decreased when combined with Atazanavir due to inhibition of CYP3A4.
+Atazanavir,Dexamethasone,The metabolism of Dexamethasone can be decreased when combined with Atazanavir due to inhibition of CYP3A4.
+Fosamprenavir,Prednisolone,The metabolism of Prednisolone can be decreased when combined with Fosamprenavir due to CYP3A4 inhibition.
+Fosamprenavir,Methylprednisolone,The metabolism of Methylprednisolone can be decreased when combined with Fosamprenavir due to CYP3A4 inhibition.
+Amprenavir,Prednisolone,The metabolism of Prednisolone can be decreased when combined with Amprenavir due to CYP3A4 inhibition.
+Amprenavir,Elagolix,The metabolism of Elagolix can be decreased when combined with Amprenavir due to CYP3A4 inhibition.
+Erythromycin,Deflazacort,The metabolism of Deflazacort can be decreased when combined with Erythromycin due to inhibition of CYP3A4.
+Erythromycin,Prednisolone,The metabolism of Prednisolone can be decreased when combined with Erythromycin due to CYP3A4 inhibition.
+Erythromycin,Methylprednisolone,The metabolism of Methylprednisolone can be decreased when combined with Erythromycin due to CYP3A4 inhibition.
+Stiripentol,Deflazacort,The metabolism of Deflazacort can be decreased when combined with Stiripentol due to CYP3A4 inhibition.
+Stiripentol,Prednisolone,The metabolism of Prednisolone can be decreased when combined with Stiripentol due to CYP3A4 inhibition.
+Fostamatinib,Methylprednisolone,The metabolism of Methylprednisolone may be altered when combined with Fostamatinib due to CYP3A4 interactions.
+Bedaquiline,Elagolix,The metabolism of Elagolix can be decreased when combined with Bedaquiline due to CYP3A4 inhibition.
+Nifedipine,Fludrocortisone,The metabolism of Fludrocortisone can be altered when combined with Nifedipine due to CYP3A4 interactions.
+Primidone,Fludrocortisone,The metabolism of Fludrocortisone can be increased when combined with Primidone due to induction of CYP3A4.
+Butabarbital,Levothyroxine,The metabolism of Levothyroxine can be increased when combined with Butabarbital due to hepatic enzyme induction including CYP enzymes.
+Phenobarbital,Levothyroxine,The metabolism of Levothyroxine can be increased when combined with Phenobarbital due to induction of hepatic enzymes.
+Phenobarbital,Betamethasone,The metabolism of Betamethasone can be increased when combined with Phenobarbital due to induction of CYP3A4.
+Phenobarbital,Prednisolone,The metabolism of Prednisolone can be increased when combined with Phenobarbital due to induction of CYP3A4.
+Phenobarbital,Methylprednisolone,The metabolism of Methylprednisolone can be increased when combined with Phenobarbital due to CYP3A4 induction.
+Phenobarbital,Dexamethasone,The metabolism of Dexamethasone can be increased when combined with Phenobarbital due to CYP3A4 induction.
+Desirudin,Hydrocortisone,The risk of bleeding may be increased when Desirudin is combined with Hydrocortisone due to pharmacodynamic interaction affecting coagulation.
+Ondansetron,Oxytocin,The risk of QT interval prolongation may be increased when Ondansetron is combined with Oxytocin due to additive pharmacodynamic effects on cardiac conduction.
+Imipramine,Oxytocin,The risk of QT interval prolongation may be increased when Imipramine is combined with Oxytocin due to additive pharmacodynamic effects.
+Arformoterol,Oxytocin,The risk of QT prolongation may be increased when Arformoterol is combined with Oxytocin.
+Metaraminol,Oxytocin,The vasopressor effects of Metaraminol may be increased when combined with Oxytocin.
+Sulindac,Desmopressin,The antidiuretic effects of Desmopressin may be enhanced when combined with Sulindac due to NSAID-mediated reduction in renal prostaglandins.
+Tramadol,Desmopressin,The antidiuretic effects of Desmopressin may be enhanced when combined with Tramadol.
+Corticotropin,Insulin human,The hypoglycemic effects of Insulin may be decreased when combined with Corticotropin due to glucocorticoid-mediated insulin resistance.
+Corticotropin,Minoxidil,The therapeutic effects of Minoxidil may be altered when combined with Corticotropin due to sodium and fluid retention effects.
+Corticotropin,Valsartan,The blood pressure lowering effects of Valsartan may be decreased when combined with Corticotropin due to sodium retention.
+Somatrem,Alprazolam,The metabolism of Alprazolam can be altered when combined with Somatrem due to growth hormone effects on CYP3A4 expression.
+Somatrem,Fosamprenavir,The metabolism of Fosamprenavir may be altered when combined with Somatrem.
+Somatrem,Miglitol,The hypoglycemic effects of Miglitol may be decreased when combined with Somatrem due to growth hormone-mediated insulin resistance.
+Saxagliptin,Pegvisomant,The hypoglycemic effects may be altered when Saxagliptin is combined with Pegvisomant due to growth hormone receptor antagonism affecting insulin sensitivity.
+Lanthanum carbonate,Levothyroxine,The absorption of Levothyroxine may be decreased when combined with Lanthanum carbonate due to chelation in the gastrointestinal tract.
+Calcium gluconate,Levothyroxine,The absorption of Levothyroxine may be decreased when combined with Calcium gluconate due to chelation in the gastrointestinal tract.
+Calcium gluconate,Liothyronine,The absorption of Liothyronine may be decreased when combined with Calcium gluconate due to chelation in the gastrointestinal tract.
+Patiromer,Triamcinolone,The systemic absorption of Triamcinolone may be altered when combined with Patiromer.
+Doxazosin,Deflazacort,The metabolism of Deflazacort can be altered when combined with Doxazosin due to pharmacokinetic interactions.
+Acebutolol,Methylprednisolone,The metabolism of Methylprednisolone may be altered when combined with Acebutolol.
+Acebutolol,Propylthiouracil,The bioavailability of Acebutolol may be altered when combined with Propylthiouracil due to altered thyroid hormone levels affecting drug metabolism.
+Bendroflumethiazide,Fludrocortisone,The hypokalemic effects may be enhanced when Bendroflumethiazide is combined with Fludrocortisone due to additive potassium loss.
+Rapacuronium,Betamethasone,The neuromuscular blocking effects of Rapacuronium may be increased when combined with Betamethasone.
+Delafloxacin,Methylprednisolone,The metabolism of Methylprednisolone may be altered when combined with Delafloxacin due to CYP3A4 interactions.
+Talimogene laherparepvec,Hydrocortisone,The immunosuppressive effects of Hydrocortisone may reduce the efficacy of Talimogene laherparepvec.
+Doxercalciferol,Indapamide,The hypercalcemic effects of Doxercalciferol may be enhanced when combined with Indapamide due to thiazide-mediated reduction in urinary calcium excretion.
+Nebivolol,Octreotide,The hypoglycemic effects may be enhanced when Nebivolol is combined with Octreotide. Beta blockers can mask hypoglycemia symptoms.
+Etodolac,Hydrocortisone,The risk of gastrointestinal side effects may be increased when Etodolac is combined with Hydrocortisone due to additive mucosal damage.
+Norgestrel,Elagolix,The efficacy of Norgestrel may be decreased when combined with Elagolix due to GnRH receptor antagonism affecting hormonal balance.
+Warfarin,Phenobarbital,The anticoagulant effect of Warfarin can be decreased when combined with Phenobarbital due to induction of CYP2C9.
+Warfarin,Rifampin,The anticoagulant effect of Warfarin can be decreased when combined with Rifampin due to induction of CYP2C9 and CYP3A4.
+Warfarin,Fluconazole,The anticoagulant effect of Warfarin can be increased when combined with Fluconazole due to inhibition of CYP2C9.
+Simvastatin,Amiodarone,The risk of myopathy and rhabdomyolysis may be increased when Simvastatin is combined with Amiodarone due to CYP3A4 inhibition.
+Simvastatin,Erythromycin,The risk of myopathy may be increased when Simvastatin is combined with Erythromycin due to CYP3A4 inhibition.
+Cyclosporine,Erythromycin,The serum concentration of Cyclosporine can be increased when combined with Erythromycin due to CYP3A4 inhibition.
+Tacrolimus,Erythromycin,The serum concentration of Tacrolimus can be increased when combined with Erythromycin due to CYP3A4 inhibition.
+Midazolam,Erythromycin,The serum concentration of Midazolam can be increased when combined with Erythromycin due to CYP3A4 inhibition.
+Digoxin,Erythromycin,The serum concentration of Digoxin can be increased when combined with Erythromycin due to P-glycoprotein inhibition.
+Digoxin,Amiodarone,The serum concentration of Digoxin can be increased when combined with Amiodarone due to P-glycoprotein inhibition.
+Methotrexate,Ibuprofen,The serum concentration of Methotrexate can be increased when combined with Ibuprofen due to reduction in renal tubular secretion.

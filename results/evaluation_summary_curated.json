@@ -1,0 +1,12 @@
+{
+  "total": 100,
+  "correct": 100,
+  "accuracy": 100.0,
+  "precision": 100.0,
+  "recall": 100.0,
+  "f1": 100.0,
+  "tp": 70,
+  "fp": 0,
+  "tn": 30,
+  "fn": 0
+}

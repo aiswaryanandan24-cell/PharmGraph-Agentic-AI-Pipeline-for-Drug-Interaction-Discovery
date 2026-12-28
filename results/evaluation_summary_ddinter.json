@@ -1,0 +1,36 @@
+{
+  "source": "DDInter 2.0 (https://ddinter2.scbdd.com)",
+  "n_positive_sampled": 500,
+  "n_negative_sampled": 500,
+  "rule_only": {
+    "tp": 127,
+    "fp": 1,
+    "tn": 499,
+    "fn": 373,
+    "precision": 0.992,
+    "recall": 0.254,
+    "f1": 0.404,
+    "accuracy": 0.626,
+    "abstain": 0,
+    "n": 1000
+  },
+  "full_pipeline": {
+    "tp": 76,
+    "fp": 1,
+    "tn": 499,
+    "fn": 424,
+    "precision": 0.987,
+    "recall": 0.152,
+    "f1": 0.263,
+    "accuracy": 0.575,
+    "abstain": 0,
+    "n": 1000
+  },
+  "miss_analysis": {
+    "total_false_negatives": 373,
+    "zero_chembl_target_misses": 373,
+    "nonzero_chembl_target_misses": 0,
+    "unresolved_drug_misses": 0,
+    "pct_misses_due_to_coverage_gap": 100.0
+  }
+}

@@ -1,0 +1,30 @@
+drug_a,drug_b,known_interaction,clinical_evidence,shared_targets,severity,confidence,predicted_interaction,correct,source
+WARFARIN,ASPIRIN,True,Increased bleeding risk — FDA black box warning,1,moderate,85,True,True,Clinical literature
+WARFARIN,IBUPROFEN,True,NSAIDs potentiate anticoagulant effect (Stockley's),4,moderate,75,True,True,Clinical literature
+WARFARIN,FLUCONAZOLE,True,CYP2C9 inhibition raises warfarin levels (FDA),2,moderate,75,True,True,Clinical literature
+SIMVASTATIN,AMIODARONE,True,Myopathy/rhabdomyolysis — FDA dose limit,6,moderate,75,True,True,Clinical literature
+SIMVASTATIN,CLARITHROMYCIN,True,CYP3A4 inhibition → rhabdomyolysis (FDA),7,moderate,85,True,True,Clinical literature
+DIGOXIN,AMIODARONE,True,Digoxin toxicity — FDA label contraindication,5,moderate,85,True,True,Clinical literature
+DIGOXIN,VERAPAMIL,True,P-glycoprotein inhibition raises digoxin (Stockley's),6,moderate,75,True,True,Clinical literature
+METHOTREXATE,IBUPROFEN,True,NSAID reduces methotrexate renal clearance (FDA),5,moderate,75,True,True,Clinical literature
+CLOPIDOGREL,OMEPRAZOLE,True,CYP2C19 inhibition reduces antiplatelet effect (FDA),1,moderate,85,True,True,Clinical literature
+FLUOXETINE,TRAMADOL,True,Serotonin syndrome risk (FDA warning 2016),2,moderate,75,True,True,Clinical literature
+FLUOXETINE,LITHIUM,True,Serotonin syndrome + lithium toxicity (Stockley's),0,none,0,False,False,Clinical literature
+LITHIUM,IBUPROFEN,True,NSAIDs reduce renal lithium clearance → toxicity,0,none,0,False,False,Clinical literature
+METFORMIN,ALCOHOL,True,Lactic acidosis risk — FDA label warning,0,none,0,False,False,Clinical literature
+PHENYTOIN,WARFARIN,True,Biphasic interaction — initial inhibition then induction,1,moderate,70,True,True,Clinical literature
+CIPROFLOXACIN,THEOPHYLLINE,True,CYP1A2 inhibition raises theophylline → seizures,5,moderate,75,True,True,Clinical literature
+FLUOXETINE,PHENYTOIN,True,CYP2C9 inhibition raises phenytoin levels,2,moderate,70,True,True,Clinical literature
+CARBAMAZEPINE,WARFARIN,True,CYP enzyme induction reduces warfarin effect,2,moderate,60,True,True,Clinical literature
+AMIODARONE,WARFARIN,True,CYP2C9 inhibition → bleeding (FDA black box),1,moderate,75,True,True,Clinical literature
+ERYTHROMYCIN,SIMVASTATIN,True,CYP3A4 inhibition → myopathy risk,6,moderate,85,True,True,Clinical literature
+VERAPAMIL,CARBAMAZEPINE,True,CYP3A4 inhibition raises carbamazepine levels,9,moderate,70,True,True,Clinical literature
+LITHIUM,METFORMIN,True,Both renally cleared — competition increases lithium,0,none,0,False,False,Clinical literature
+DIGOXIN,CLARITHROMYCIN,True,P-gp inhibition → digoxin toxicity (FDA),5,moderate,85,True,True,Clinical literature
+METFORMIN,LISINOPRIL,False,Safe combination — widely used together in T2DM+HTN,0,none,0,False,True,Clinical literature
+ATORVASTATIN,AMLODIPINE,False,Well-tolerated combination (CAMELOT trial),1,moderate,75,True,False,Clinical literature
+ASPIRIN,LISINOPRIL,False,Generally safe at low aspirin doses,0,none,0,False,True,Clinical literature
+AMLODIPINE,METFORMIN,False,Calcium channel blockers do not affect metformin,4,mild,75,True,False,Clinical literature
+ATORVASTATIN,LISINOPRIL,False,Safe combination — standard cardiovascular polypharmacy,0,none,0,False,True,Clinical literature
+OMEPRAZOLE,METFORMIN,False,No clinically relevant interaction,4,mild,65,True,False,Clinical literature
+AMLODIPINE,OMEPRAZOLE,False,No significant interaction documented,5,moderate,70,True,False,Clinical literature

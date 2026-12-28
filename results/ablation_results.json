@@ -1,0 +1,52 @@
+{
+  "benchmark_size": 146,
+  "positives": 95,
+  "negatives": 51,
+  "method_1_shared_target_rule": {
+    "accuracy": 69.91869918699187,
+    "precision": 71.73913043478261,
+    "recall": 85.71428571428571,
+    "f1": 78.10650887573964,
+    "tp": 66,
+    "fp": 26,
+    "tn": 20,
+    "fn": 11,
+    "total": 123
+  },
+  "method_2_single_llm": {
+    "accuracy": 76.71232876712328,
+    "precision": 100.0,
+    "recall": 64.21052631578948,
+    "f1": 78.20512820512822,
+    "tp": 61,
+    "fp": 0,
+    "tn": 51,
+    "fn": 34,
+    "total": 146
+  },
+  "method_3_graph_plus_llm": {
+    "accuracy": 77.23577235772358,
+    "precision": 90.1639344262295,
+    "recall": 71.42857142857143,
+    "f1": 79.71014492753623,
+    "tp": 55,
+    "fp": 6,
+    "tn": 40,
+    "fn": 22,
+    "total": 123
+  },
+  "method_4_full_pipeline": {
+    "accuracy": 69.91869918699187,
+    "precision": 71.73913043478261,
+    "recall": 85.71428571428571,
+    "f1": 78.10650887573964,
+    "tp": 66,
+    "fp": 26,
+    "tn": 20,
+    "fn": 11,
+    "total": 123
+  },
+  "mcnemar_chi2": 0.0,
+  "mcnemar_p_value": 1.0,
+  "mcnemar_significant": false
+}

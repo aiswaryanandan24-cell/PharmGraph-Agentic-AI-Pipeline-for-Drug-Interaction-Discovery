@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Environment & secrets: never commit API keys
+.env
+key.txt
+*.key
+secrets.txt
+.streamlit/secrets.toml
+
+# Large / rebuildable data and models (see README "Build the knowledge graph")
+*.pkl
+*.db
+*.sqlite
+*.h5
+*.pt
+*.pth
+
+# Third-party raw data (download from the original sources; see README)
+ddinter/
+ddinter_downloads_code_*.csv
+ddinter_all_pairs_any_level.json
+ddinter_holdout_positive.csv
+data/drug_target_interactions.csv
+data/drugs.csv
+data/DDIMDL/
+
+# Local drafts and documents
+*.docx
+Claude outputs/
+
+# Test cache
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build artifacts
+dist/
+build/
+*.egg-info/

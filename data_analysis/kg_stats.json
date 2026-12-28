@@ -1,0 +1,188 @@
+{
+  "total_nodes": 15557,
+  "total_edges": 96763,
+  "drug_nodes": 10000,
+  "target_nodes": 4527,
+  "activity_type_counts": {
+    "Kd": 60743,
+    "IC50": 22120,
+    "Ki": 11470,
+    "EC50": 2430
+  },
+  "target_type_counts": {
+    "SINGLE PROTEIN": 4273,
+    "PROTEIN COMPLEX": 254
+  },
+  "top_20_most_connected_drugs": [
+    [
+      "MOLIBRESIB",
+      728
+    ],
+    [
+      "IMATINIB",
+      527
+    ],
+    [
+      "SORAFENIB",
+      513
+    ],
+    [
+      "SUNITINIB",
+      507
+    ],
+    [
+      "LAPATINIB",
+      507
+    ],
+    [
+      "ERLOTINIB",
+      504
+    ],
+    [
+      "GEFITINIB",
+      502
+    ],
+    [
+      "ALVOCIDIB",
+      497
+    ],
+    [
+      "NILOTINIB",
+      497
+    ],
+    [
+      "TOZASERTIB",
+      497
+    ],
+    [
+      "BI-2536",
+      492
+    ],
+    [
+      "QUIZARTINIB",
+      492
+    ],
+    [
+      "CRIZOTINIB",
+      491
+    ],
+    [
+      "FORETINIB",
+      488
+    ],
+    [
+      "VATALANIB",
+      487
+    ],
+    [
+      "CEDIRANIB",
+      487
+    ],
+    [
+      "LINIFANIB",
+      486
+    ],
+    [
+      "R-406",
+      486
+    ],
+    [
+      "PICTILISIB",
+      486
+    ],
+    [
+      "LESTAURTINIB",
+      485
+    ]
+  ],
+  "top_20_most_targeted_proteins": [
+    [
+      "Alpha-1A adrenergic receptor",
+      0
+    ],
+    [
+      "Alpha-1B adrenergic receptor",
+      0
+    ],
+    [
+      "Alpha-1D adrenergic receptor",
+      0
+    ],
+    [
+      "Alpha-2A adrenergic receptor",
+      0
+    ],
+    [
+      "Alpha-2B adrenergic receptor",
+      0
+    ],
+    [
+      "Alpha-2C adrenergic receptor",
+      0
+    ],
+    [
+      "D(2) dopamine receptor",
+      0
+    ],
+    [
+      "5-hydroxytryptamine receptor 1A",
+      0
+    ],
+    [
+      "Beta-casein",
+      0
+    ],
+    [
+      "5-hydroxytryptamine receptor 1D",
+      0
+    ],
+    [
+      "D(1A) dopamine receptor",
+      0
+    ],
+    [
+      "D(3) dopamine receptor",
+      0
+    ],
+    [
+      "D(4) dopamine receptor",
+      0
+    ],
+    [
+      "5-hydroxytryptamine receptor 1B",
+      0
+    ],
+    [
+      "5-hydroxytryptamine receptor 2A",
+      0
+    ],
+    [
+      "5-hydroxytryptamine receptor 2C",
+      0
+    ],
+    [
+      "Voltage-gated inwardly rectifying potassium channel KCNH2",
+      0
+    ],
+    [
+      "Solute carrier family 22 member 1",
+      0
+    ],
+    [
+      "Ribosyldihydronicotinamide dehydrogenase [quinone]",
+      0
+    ],
+    [
+      "Interstitial collagenase",
+      0
+    ]
+  ],
+  "drugs_with_0_targets": 6260,
+  "drugs_with_1_target": 809,
+  "drugs_with_5plus_targets": 1717,
+  "drugs_with_10plus_targets": 919,
+  "median_drug_target_count": 0.0,
+  "mean_drug_target_count": 7.669967987194878,
+  "ddinter_drug_vocabulary_size": "N/A",
+  "kg_coverage_of_ddinter_pct": "N/A"
+}

@@ -1,0 +1,216 @@
+{
+  "group_A_total": 100,
+  "group_B_total": 100,
+  "tp": 100,
+  "fp": 0,
+  "tn": 60,
+  "kg_gaps": 40,
+  "abstain_A": 0,
+  "abstain_B": 0,
+  "chembl_precision": 1.0,
+  "kg_coverage": 0.6,
+  "kg_gap_rate": 0.4,
+  "kg_gap_drug_pairs": [
+    {
+      "drug_a": "Prednisolone",
+      "drug_b": "Atazanavir",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Hydrocortisone",
+      "drug_b": "Desirudin",
+      "ddinter_level": "Major"
+    },
+    {
+      "drug_a": "Indapamide",
+      "drug_b": "Doxercalciferol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Oxytocin",
+      "drug_b": "Ondansetron",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Triamcinolone",
+      "drug_b": "Patiromer",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Stiripentol",
+      "drug_b": "Deflazacort",
+      "ddinter_level": "Major"
+    },
+    {
+      "drug_a": "Methylprednisolone",
+      "drug_b": "Fostamatinib",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Pegvisomant",
+      "drug_b": "Saxagliptin",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Desmopressin",
+      "drug_b": "Sulindac",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Minoxidil",
+      "drug_b": "Corticotropin",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Methylprednisolone",
+      "drug_b": "Fosamprenavir",
+      "ddinter_level": "Major"
+    },
+    {
+      "drug_a": "Bedaquiline",
+      "drug_b": "Elagolix",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Levothyroxine",
+      "drug_b": "Calcium gluconate",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Liothyronine",
+      "drug_b": "Calcium gluconate",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Amprenavir",
+      "drug_b": "Elagolix",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Alprazolam",
+      "drug_b": "Somatrem",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Oxytocin",
+      "drug_b": "Imipramine",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Valsartan",
+      "drug_b": "Corticotropin",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Butabarbital",
+      "drug_b": "Levothyroxine",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Prednisolone",
+      "drug_b": "Stiripentol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Octreotide",
+      "drug_b": "Nebivolol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Fosamprenavir",
+      "drug_b": "Somatrem",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Bendroflumethiazide",
+      "drug_b": "Fludrocortisone",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Betamethasone",
+      "drug_b": "Rapacuronium",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Erythromycin",
+      "drug_b": "Deflazacort",
+      "ddinter_level": "Major"
+    },
+    {
+      "drug_a": "Methylprednisolone",
+      "drug_b": "Delafloxacin",
+      "ddinter_level": "Major"
+    },
+    {
+      "drug_a": "Hydrocortisone",
+      "drug_b": "Talimogene laherparepvec",
+      "ddinter_level": "Major"
+    },
+    {
+      "drug_a": "Doxazosin",
+      "drug_b": "Deflazacort",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Oxytocin",
+      "drug_b": "Arformoterol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Oxytocin",
+      "drug_b": "Metaraminol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Desmopressin",
+      "drug_b": "Tramadol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Norgestrel",
+      "drug_b": "Elagolix",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Methylprednisolone",
+      "drug_b": "Acebutolol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Propylthiouracil",
+      "drug_b": "Acebutolol",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Levothyroxine",
+      "drug_b": "Lanthanum carbonate",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Fludrocortisone",
+      "drug_b": "Primidone",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Insulin human",
+      "drug_b": "Corticotropin",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Hydrocortisone",
+      "drug_b": "Etodolac",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Fludrocortisone",
+      "drug_b": "Nifedipine",
+      "ddinter_level": "Moderate"
+    },
+    {
+      "drug_a": "Miglitol",
+      "drug_b": "Somatrem",
+      "ddinter_level": "Moderate"
+    }
+  ],
+  "false_alarm_drug_pairs": []
+}

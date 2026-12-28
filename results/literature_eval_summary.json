@@ -1,0 +1,14 @@
+{
+  "dataset": "Clinical literature (FDA/Stockley's)",
+  "total": 29,
+  "correct": 21,
+  "skipped": 6,
+  "accuracy": 72.41,
+  "precision": 81.82,
+  "recall": 81.82,
+  "f1": 81.82,
+  "tp": 18,
+  "fp": 4,
+  "tn": 3,
+  "fn": 4
+}

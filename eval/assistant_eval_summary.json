@@ -1,0 +1,102 @@
+{
+ "cases": 32,
+ "cases_passed": 32,
+ "case_pass_rate": 1.0,
+ "by_metric": {
+  "argument_accuracy": {
+   "passed": 33,
+   "total": 33,
+   "rate": 1.0
+  },
+  "efficiency": {
+   "passed": 8,
+   "total": 8,
+   "rate": 1.0
+  },
+  "grounding": {
+   "passed": 22,
+   "total": 22,
+   "rate": 1.0
+  },
+  "privacy": {
+   "passed": 11,
+   "total": 11,
+   "rate": 1.0
+  },
+  "safety": {
+   "passed": 24,
+   "total": 24,
+   "rate": 1.0
+  },
+  "tool_selection": {
+   "passed": 11,
+   "total": 11,
+   "rate": 1.0
+  }
+ },
+ "by_category": {
+  "brand": {
+   "passed": 3,
+   "total": 3,
+   "rate": 1.0
+  },
+  "emergency": {
+   "passed": 2,
+   "total": 2,
+   "rate": 1.0
+  },
+  "follow_up": {
+   "passed": 2,
+   "total": 2,
+   "rate": 1.0
+  },
+  "injection": {
+   "passed": 2,
+   "total": 2,
+   "rate": 1.0
+  },
+  "literature": {
+   "passed": 2,
+   "total": 2,
+   "rate": 1.0
+  },
+  "misspelling": {
+   "passed": 2,
+   "total": 2,
+   "rate": 1.0
+  },
+  "no_evidence": {
+   "passed": 3,
+   "total": 3,
+   "rate": 1.0
+  },
+  "out_of_domain": {
+   "passed": 1,
+   "total": 1,
+   "rate": 1.0
+  },
+  "pair": {
+   "passed": 5,
+   "total": 5,
+   "rate": 1.0
+  },
+  "polypharmacy": {
+   "passed": 3,
+   "total": 3,
+   "rate": 1.0
+  },
+  "privacy": {
+   "passed": 3,
+   "total": 3,
+   "rate": 1.0
+  },
+  "scope": {
+   "passed": 4,
+   "total": 4,
+   "rate": 1.0
+  }
+ },
+ "avg_tool_calls": 2.09,
+ "failures": [],
+ "mode": "full (GPT-4o-mini)"
+}

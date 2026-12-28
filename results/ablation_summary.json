@@ -1,0 +1,49 @@
+{
+  "rule_only": {
+    "tp": 100,
+    "fp": 0,
+    "tn": 100,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "abstain": 0,
+    "n": 200
+  },
+  "llm_only": {
+    "tp": 25,
+    "fp": 2,
+    "tn": 98,
+    "fn": 75,
+    "precision": 0.926,
+    "recall": 0.25,
+    "f1": 0.394,
+    "accuracy": 0.615,
+    "abstain": 0,
+    "n": 200
+  },
+  "full_pipeline": {
+    "tp": 59,
+    "fp": 0,
+    "tn": 100,
+    "fn": 41,
+    "precision": 1.0,
+    "recall": 0.59,
+    "f1": 0.742,
+    "accuracy": 0.795,
+    "abstain": 0,
+    "n": 200
+  },
+  "false_negative_analysis": {
+    "total_fn": 41,
+    "severity_breakdown": {
+      "mild": 41
+    },
+    "shared_target_count_breakdown": {
+      "1 shared target": 34,
+      "2\u20133 shared targets": 6,
+      "4+ shared targets": 1
+    }
+  }
+}
